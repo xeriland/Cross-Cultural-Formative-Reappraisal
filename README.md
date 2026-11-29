@@ -3,7 +3,9 @@
 International research examining formative reappraisal, culturally adaptive AI-supported emotion regulation, and learner re-engagement in intelligent learning environments.
 
 ### Culturally Adaptive AI-Supported Emotion Regulation and Learner Re-Engagement
-
+<p align="center">
+  <img src="Formative_Reappraisal_GitHub_Preview.jpg" width="700">
+</p>
 ---
 
 ## Project Overview
